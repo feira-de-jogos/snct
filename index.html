@@ -140,13 +140,13 @@
     }
 
     /* Cores fortes alternadas estilo cartuchos Famicom/NES */
-    .game-card:nth-child(1) { --accent: var(--nes-red); }
-    .game-card:nth-child(2) { --accent: var(--nes-blue); }
-    .game-card:nth-child(3) { --accent: var(--nes-orange); }
-    .game-card:nth-child(4) { --accent: var(--nes-green); }
-    .game-card:nth-child(5) { --accent: var(--nes-yellow); }
-    .game-card:nth-child(6) { --accent: var(--nes-cyan); }
-    .game-card:nth-child(7) { --accent: var(--nes-magenta); }
+    .game-card:nth-child(7n + 1) { --accent: var(--nes-red); }
+    .game-card:nth-child(7n + 2) { --accent: var(--nes-blue); }
+    .game-card:nth-child(7n + 3) { --accent: var(--nes-orange); }
+    .game-card:nth-child(7n + 4) { --accent: var(--nes-green); }
+    .game-card:nth-child(7n + 5) { --accent: var(--nes-yellow); }
+    .game-card:nth-child(7n + 6) { --accent: var(--nes-cyan); }
+    .game-card:nth-child(7n + 7) { --accent: var(--nes-magenta); }
 
     .game-card:hover {
       transform: translate(-4px, -4px);
@@ -214,13 +214,13 @@
     }
 
     /* Ajustes para o card amarelo ter bom contraste no hover */
-    .game-card:nth-child(5) .game-url,
-    .game-card:nth-child(6) .game-url {
+    .game-card:nth-child(7n + 5) .game-url,
+    .game-card:nth-child(7n + 6) .game-url {
       color: var(--nes-white);
     }
 
-    .game-card:nth-child(5) .game-url:hover,
-    .game-card:nth-child(6) .game-url:hover {
+    .game-card:nth-child(7n + 5) .game-url:hover,
+    .game-card:nth-child(7n + 6) .game-url:hover {
       color: #000;
     }
 
@@ -282,6 +282,21 @@
             rel="noopener noreferrer"
           >
             https://cyber-moon.negoci.online/
+          </a>
+        </div>
+      </article>
+
+      <article class="game-card">
+        <div class="card-top-strip"></div>
+        <div class="card-body">
+          <h2 class="game-title"><span class="cursor">►</span><span>Flesh to Chrome</span></h2>
+          <a
+            class="game-url"
+            href="https://flesh-to-chrome.feira-de-jogos.dev.br/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            https://flesh-to-chrome.feira-de-jogos.dev.br/
           </a>
         </div>
       </article>
